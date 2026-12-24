@@ -1,7 +1,4 @@
-# Pulse design tokens (locked gates 1–7)
-
-Teaching project. Rulers: A frontend-design + B Linear/Raycast.
-Visual baseline: static preview at /workspace/pulse-preview/index.html
+# Pulse design tokens
 
 ## Product
 Developer "service heartbeat" monitoring. Dark, restrained, product-as-hero.
@@ -20,7 +17,7 @@ Hero = fake product panel with heartbeat polyline (left copy ~42% / right panel 
 | accent | `#3DDCFF` | ONLY accent (chart, Live, primary CTA) |
 | accent-dim | `rgba(61,220,255,0.12)` | soft highlight |
 
-## Type (Inter / Geist)
+## Type (Inter)
 - Display: 56–64 / semibold / tracking ≈ -0.03em
 - H2: 28–32 / medium / -0.02em
 - Body: 16 / regular / 1.5
@@ -47,7 +44,7 @@ No multicolor glow. Shadow never replaces hairline.
 - Three equal feature cards, gap 16–24
 - Footer single row + top hairline
 
-## Copy (EN ok)
+## Copy
 - H1: Keep every service breathing.
 - Lede: Pulse watches latency, errors, and uptime as one quiet signal — so you notice the skip before users do.
 - Features: Unified heartbeat / Quiet alerts / One panel

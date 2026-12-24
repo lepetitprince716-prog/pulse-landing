@@ -12,7 +12,7 @@ const cards = [
   {
     n: "03",
     title: "One panel",
-    body: "A single dark surface for on-call. No dashboard collage, no decorative glow.",
+    body: "One screen for whoever is on call.",
   },
 ];
 
