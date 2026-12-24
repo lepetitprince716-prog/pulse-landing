@@ -1,6 +1,6 @@
 # Pulse
 
-Teaching landing for a fictional service-heartbeat product.
+A demo landing page for Pulse, a fictional service-monitoring product.
 
 - Design tokens: see [TOKENS.md](TOKENS.md)
 - Stack: Next.js 15 App Router, Inter via `next/font`, accent `#3DDCFF`
@@ -9,3 +9,5 @@ Teaching landing for a fictional service-heartbeat product.
 npm install
 npm run dev
 ```
+
+Then open `http://localhost:3000`.

@@ -44,7 +44,7 @@ No multicolor glow. Shadow never replaces hairline.
 - Three equal feature cards, gap 16–24
 - Footer single row + top hairline
 
-## Copy (EN ok)
+## Copy
 - H1: Keep every service breathing.
 - Lede: Pulse watches latency, errors, and uptime as one quiet signal — so you notice the skip before users do.
 - Features: Unified heartbeat / Quiet alerts / One panel
